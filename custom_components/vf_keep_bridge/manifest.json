@@ -1,0 +1,19 @@
+{
+  "domain": "vf_keep_bridge",
+  "name": "Keep to HTTPS inbox bridge",
+  "after_dependencies": [
+    "google_keep_sync"
+  ],
+  "codeowners": [
+    "@Unique-Trade"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "todo"
+  ],
+  "documentation": "https://github.com/Unique-Trade/vf-keep-bridge",
+  "iot_class": "cloud_push",
+  "issue_tracker": "https://github.com/Unique-Trade/vf-keep-bridge/issues",
+  "requirements": [],
+  "version": "0.1.2"
+}
