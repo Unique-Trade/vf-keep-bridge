@@ -1,0 +1,34 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Keep to HTTPS inbox",
+        "description": "Choose the Google Keep Sync to-do entity and matching list ID, and enter an HTTPS endpoint. Leave the optional credential empty to keep HTTP delivery disabled.",
+        "data": {
+          "keep_entity_id": "Google Keep to-do entity",
+          "keep_list_id": "Google Keep list ID",
+          "endpoint": "HTTPS endpoint",
+          "secret": "Bearer credential (optional; empty disables delivery)"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigure Keep to HTTPS inbox",
+        "description": "Re-enter the source entity, unchanged list ID, and HTTPS endpoint. Leave the optional credential empty to disable delivery.",
+        "data": {
+          "keep_entity_id": "Google Keep to-do entity",
+          "keep_list_id": "Google Keep list ID (cannot change for this entry)",
+          "endpoint": "HTTPS endpoint",
+          "secret": "Bearer credential (optional; empty disables delivery)"
+        }
+      }
+    },
+    "error": {
+      "required": "This field is required.",
+      "invalid_endpoint": "Enter a valid HTTPS URL without user information, query parameters, or a fragment.",
+      "list_id_immutable": "The list ID cannot change for an existing queue. Create a separate entry for a different list."
+    },
+    "abort": {
+      "already_configured": "This Keep list is already configured."
+    }
+  }
+}
