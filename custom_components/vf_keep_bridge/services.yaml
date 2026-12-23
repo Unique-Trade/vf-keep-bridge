@@ -1,0 +1,3 @@
+retry_failed:
+  name: Retry failed messages
+  description: Retry retained messages after the cause has been corrected.
